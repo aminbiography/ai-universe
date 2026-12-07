@@ -1,7 +1,7 @@
-&#x20;\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/aminbiography%20%7C%20AI%20Universe-Artificial%20Intelligence-skyblue?style=for-the-badge&labelColor=green](https://img.shields.io/badge/aminbiography%20%7C%20AI%20Universe-Artificial%20Intelligence-skyblue?style=for-the-badge\&labelColor=green)" alt="aminbiography | AI Universe">
-&#x20; \<img src="[https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge&labelColor=green](https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge\&labelColor=green)" alt="Study-Based Development">
-\</p>
+<p align="center">
+<img src="[https://img.shields.io/badge/aminbiography%20%7C%20AI%20Universe-Artificial%20Intelligence-skyblue?style=for-the-badge&labelColor=green](https://img.shields.io/badge/aminbiography%20%7C%20AI%20Universe-Artificial%20Intelligence-skyblue?style=for-the-badge\&labelColor=green)" alt="aminbiography | AI Universe">
+<img src="[https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge&labelColor=green](https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge\&labelColor=green)" alt="Study-Based Development">
+</p>
 
 \<p align="center">
 &#x20; An interactive AI discovery platform bringing together artificial intelligence tools, machine-learning services, and developer APIs from multiple public catalogs, with dynamic search, filtering, and locally bundled fallback data.
