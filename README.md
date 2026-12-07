@@ -1,7 +1,8 @@
-<p align="center">  
-  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-17-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 17">
-  <img src="https://img.shields.io/badge/Development-Study--Based%20&-AI-Assistence-purple?style=for-the-badge&labelColor=green" alt="Study-Based & AI Assistance Development">
-</p> 
+<p align="center">
+<img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-17-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 17">
+
+<img src="https://img.shields.io/badge/Development-Study--Based%20%26%20AI--Assisted%20Development-purple?style=for-the-badge&labelColor=green" alt="Study-Based & AI-Assisted Development">
+</p>
 
 <p align="center">
 An interactive AI discovery platform bringing together artificial intelligence tools, machine-learning services, and developer APIs from multiple public catalogs, with dynamic search, filtering, and locally bundled fallback data.
