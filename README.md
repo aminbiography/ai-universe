@@ -1,98 +1,188 @@
-# AI Universe Hub   
+&#x20;\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/aminbiography%20%7C%20AI%20Universe-Artificial%20Intelligence-skyblue?style=for-the-badge&labelColor=green](https://img.shields.io/badge/aminbiography%20%7C%20AI%20Universe-Artificial%20Intelligence-skyblue?style=for-the-badge\&labelColor=green)" alt="aminbiography | AI Universe">
+&#x20; \<img src="[https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge&labelColor=green](https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge\&labelColor=green)" alt="Study-Based Development">
+\</p>
+
+\<p align="center">
+&#x20; An interactive AI discovery platform bringing together artificial intelligence tools, machine-learning services, and developer APIs from multiple public catalogs, with dynamic search, filtering, and locally bundled fallback data.
+\</p>
 
 ---
 
-## Explore the World of Artificial Intelligence
-**Discover AI products, explore machine-learning services, and navigate developer APIs through a unified, multi-source directory.**
+# AI Universe | Discover AI Tools
 
 ---
 
-**Live Website:** https://aminbiography.github.io/ai-universe/
+**Live URL:** [https://aminbiography.github.io/ai-universe/](https://aminbiography.github.io/ai-universe/)
+
+---
+
+
+
+\<p align="center">
+&#x20; \<em>Visual background reference for the AI Universe project.\</em>
+\</p>
 
 ---
 
 ## Project Overview
 
-AI Universe is a web-based AI discovery platform that brings together listings from multiple public catalogs in one searchable interface.
+**AI Universe** is a browser-based AI discovery platform developed using HTML5, CSS3, Bootstrap 5, and JavaScript. The project brings together publicly available artificial intelligence tools, machine-learning services, and developer APIs within a unified web interface.
 
-The platform provides a centralized view of AI tools, machine-learning products, and developer APIs. Users can explore available services, review their descriptions and capabilities, identify pricing information, and visit their respective provider websites.
+The application integrates multiple external data sources to present AI products and API providers in an organized, searchable catalog. Users can explore available resources, search by product names or capabilities, filter listings by resource type and free-tier availability, and access additional information about individual entries.
 
-By combining remote catalog sources with locally bundled fallback data, AI Universe is designed to maintain directory functionality even when an external data source becomes unavailable.
+The platform retrieves data independently from two public catalogs: Flocci AI Tools and Public APIs. It also includes a locally bundled JSON fallback catalog to maintain basic application functionality when external sources are unavailable.
 
-## Core Features
+An additional HTML and JavaScript implementation demonstrates an earlier AI tools discovery experience using the Programming Hero AI Tools API.
 
-- **Multi-Source Discovery:** Integrates multiple public catalogs into one directory.
-- **AI Product Exploration:** Retrieves AI product and service listings from Flocci AI Tools.
-- **Machine-Learning API Directory:** Integrates API listings from Public APIs.
-- **Live Catalog Retrieval:** Fetches catalog data asynchronously using the JavaScript Fetch API.
-- **Unified Data Structure:** Normalizes records from different sources for consistent presentation.
-- **Search and Discovery:** Searches by tool name, description, category, subcategory, source, capabilities, and keywords.
-- **Category Filtering:** Switches between all listings, AI tools, AI APIs, and free or free-tier entries.
-- **Sorting Options:** Organizes results alphabetically or by catalog source.
-- **Dynamic Card Interface:** Displays catalog entries in a responsive card-based layout.
-- **Detailed Information Modal:** Presents descriptions, categories, pricing information, capabilities, and relevant links.
-- **Provider Navigation:** Provides direct links to external product and service websites.
-- **Progressive Results:** Loads additional entries through a Load More control.
-- **Duplicate Filtering:** Removes duplicate listings based on normalized names.
-- **Local Fallback Catalog:** Uses bundled JSON data when remote catalogs cannot provide results.
-- **Responsive Interface:** Supports desktop, tablet, and mobile screen sizes.
+Developed as part of a practical web development learning journey, this project focuses on JavaScript programming, asynchronous data retrieval, API integration, dynamic DOM manipulation, and interactive user interface development.
 
-## Integrated Data Sources
+---
 
-| Data Source | Integration | Purpose |
-|---|---|---|
-| [Flocci AI Tools](https://aitools.flocci.in/) | Public JSON catalog snapshot | AI products, tools, capabilities, categories, and pricing information |
-| [Public APIs](https://publicapis.lol/) | Machine-learning API endpoint | Machine-learning API directory entries |
-| Local JSON Catalog | Bundled fallback file | Alternative listings when external catalogs are unavailable |
+## Features & Functionality
 
-### Multi-Source Data Flow
+### AI Tools Discovery
 
-1. The application requests data from the available remote catalog endpoints independently.
-2. Each response is normalized into a common JavaScript object structure.
-3. Duplicate entries are removed.
-4. Retrieved records are displayed through dynamically generated cards.
-5. Search, filtering, and sorting operate on the combined catalog.
-6. If remote catalogs fail to return usable results, the application loads its local fallback JSON catalog.
+- Displays AI products and platforms from public AI tool catalogs.
+- Presents tool names, descriptions, categories, and available capabilities.
+- Identifies individual entries as AI tools or AI APIs.
+- Provides direct links to external provider websites.
+- Organizes AI resources within a responsive card-based interface.
 
-## Search and Exploration
+### AI API Discovery
 
-The directory provides several ways to explore its catalog:
+- Retrieves machine-learning API listings from the Public APIs catalog.
+- Displays API names, descriptions, categories, and authentication information.
+- Identifies available HTTPS and CORS support when provided by the source.
+- Provides links to external API providers and their documentation.
 
-| Discovery Option | Function |
-|---|---|
-| All | Displays all available listings |
-| AI Tools | Filters AI product and service entries |
-| AI APIs | Displays machine-learning API entries |
-| Free / Free Tier | Filters entries identified as free or free-to-start |
-| Name A–Z | Sorts listings alphabetically |
-| Source | Groups listings by their catalog source |
+### Live Product Search
 
-The search interface supports matching across names, descriptions, categories, subcategories, capabilities, and keywords.
+- Includes an interactive search field in the application header.
+- Searches dynamically across tool names, descriptions, categories, and capabilities.
+- Updates displayed results based on search input.
+- Provides an empty-state message when no matching results are found.
 
-## Technology Stack
+### Interactive Filtering
 
-| Technology | Application |
-|---|---|
-| HTML5 | Website structure and content |
-| CSS3 | Visual styling, layouts, animations, and responsive presentation |
-| JavaScript | Application logic and dynamic rendering |
-| Bootstrap 5.3.3 | Responsive layout and interface components |
-| Bootstrap Icons | Interface icons |
-| Fetch API | Remote catalog retrieval |
-| JSON | Catalog data exchange and local fallback storage |
-| Google Fonts | Typography |
+- Includes an All filter to display available resources.
+- Provides an AI Tools filter for AI product listings.
+- Provides an AI APIs filter for API listings.
+- Includes a Free / Free Tier filter for entries identified as free or offering free-tier access.
+- Updates the catalog dynamically when filters are selected.
 
-## Visual Design
+### Sorting & Organization
 
-AI Universe combines a modern interface with a distinctive technology-inspired visual identity.
+- Supports alphabetical sorting by name (A–Z).
+- Supports sorting by catalog source.
+- Organizes entries into a responsive grid layout.
+- Removes duplicate entries based on normalized tool names.
 
-- Printed circuit board (PCB) artwork in the main header.
-- Animated glitter and shimmer effects.
-- Gradient buttons with teal, green, yellow, purple, lavender, and pink tones.
-- Interactive hover effects and glowing card borders.
-- Responsive catalog card layouts.
-- Modal-based information presentation.
-- Consistent spacing, typography, and visual hierarchy.
+### Detailed Information Modal
+
+- Provides an interactive Details button for individual listings.
+- Displays descriptions, categories, pricing information, and data sources.
+- Presents authentication information when available.
+- Displays relevant capabilities and keywords.
+- Provides direct links to official websites and additional source details.
+
+### Dynamic Catalog Loading
+
+- Fetches AI tool information from the Flocci AI Tools catalog.
+- Retrieves machine-learning API listings from the Public APIs catalog.
+- Processes multiple external data sources independently.
+- Normalizes incoming JSON data into a consistent application structure.
+- Handles unavailable external sources using Promise-based asynchronous operations.
+
+### Local Fallback Data
+
+- Includes a locally bundled JSON catalog.
+- Provides alternative AI tool and API listings when external catalogs cannot be accessed.
+- Maintains basic discovery functionality without depending entirely on remote sources.
+- Displays catalog loading and availability status messages.
+
+### Load More Functionality
+
+- Initially displays nine catalog entries.
+- Provides a Load More button to display additional results.
+- Updates the visible listing count dynamically.
+- Hides the button when all matching entries have been displayed.
+
+### Additional AI Tools Implementation
+
+- Includes an alternative AI discovery interface in `ph.html`.
+- Integrates the Programming Hero AI Tools API.
+- Dynamically generates AI tool cards using JavaScript.
+- Retrieves individual AI tool information through a dedicated API endpoint.
+- Demonstrates modal-based presentation of AI descriptions, pricing, features, integrations, and examples.
+
+---
+
+## Technologies & Tools
+
+| Technology           | Application                                                 |
+| -------------------- | ----------------------------------------------------------- |
+| HTML5                | Web page structure and content                              |
+| CSS3                 | Styling, visual effects, animations, and responsive layouts |
+| JavaScript (ES6)     | Application functionality and interactive behavior          |
+| Bootstrap 5          | Responsive layout, cards, components, and modal interfaces  |
+| Bootstrap Icons      | Interface icons and visual indicators                       |
+| Fetch API            | Retrieving data from external API endpoints                 |
+| JSON                 | External catalog data and local fallback resources          |
+| Async JavaScript     | Asynchronous data retrieval and processing                  |
+| Promise.allSettled() | Independent handling of multiple external data sources      |
+| DOM Manipulation     | Dynamic catalog rendering and interface updates             |
+| GitHub Pages         | Application deployment                                      |
+
+---
+
+## Project Information
+
+| Attribute                  | Details                                                                   |
+| -------------------------- | ------------------------------------------------------------------------- |
+| Project Name               | AI Universe                                                               |
+| Project Type               | AI Tools & API Discovery Web Application                                  |
+| Development Approach       | Study-Based Development                                                   |
+| Primary Language           | JavaScript                                                                |
+| Markup Language            | HTML5                                                                     |
+| Styling                    | CSS3                                                                      |
+| UI Framework               | Bootstrap 5                                                               |
+| Main HTML File             | `index.html`                                                              |
+| Main JavaScript File       | `script.js`                                                               |
+| Additional HTML File       | `ph.html`                                                                 |
+| Additional JavaScript File | `script-ph.js`                                                            |
+| Local Data File            | `data/fallback-tools.json`                                                |
+| External AI Tools Source   | Flocci AI Tools                                                           |
+| External API Source        | Public APIs                                                               |
+| Additional API Source      | Programming Hero AI Tools API                                             |
+| Deployment Platform        | GitHub Pages                                                              |
+| Repository                 | [aminbiography/ai-universe](https://github.com/aminbiography/ai-universe) |
+| Maintained By              | Mohammad Aminul Islam                                                     |
+
+---
+
+## Data Sources & API Integration
+
+The application combines information from multiple public data sources to provide a unified AI discovery experience.
+
+| Data Source                                                                        | Application                                            |
+| ---------------------------------------------------------------------------------- | ------------------------------------------------------ |
+| [Flocci AI Tools](https://aitools.flocci.in/)                                      | AI products, platforms, categories, and capabilities   |
+| [Public APIs](https://publicapis.lol/)                                             | Machine-learning API listings and provider information |
+| [Programming Hero AI Tools API](https://openapi.programming-hero.com/api/ai/tools) | AI tool listings in the additional implementation      |
+| Local JSON Catalog                                                                 | Fallback AI tools and API provider information         |
+
+### Data Retrieval & Processing
+
+The primary implementation uses JavaScript's Fetch API to retrieve JSON data from external sources.
+
+The application processes the available responses independently, normalizes their structures, combines successful results, and removes duplicate entries before displaying them.
+
+If one external catalog becomes unavailable, the application can continue using the other successful source. When both remote catalogs fail, it attempts to load the locally bundled fallback data.
+
+**Important:** External API availability, pricing, authentication requirements, rate limits, and access policies depend on the respective providers and may change over time.
+
+---
 
 ## Repository Structure
 
@@ -105,40 +195,55 @@ ai-universe/
 ├── data/
 │   └── fallback-tools.json
 │
+├── README.md
 ├── index.html
-├── script.js
 ├── ph.html
 ├── script-ph.js
-└── README.md
+└── script.js
 ```
 
-| File or Directory | Description |
-|---|---|
-| `index.html` | Main AI Universe interface and styling |
-| `script.js` | Multi-source catalog integration, normalization, searching, filtering, sorting, and rendering |
-| `ph.html` | Separate Programming Hero interface |
-| `script-ph.js` | JavaScript associated with the Programming Hero interface |
-| `assets/` | Project images and visual resources |
-| `data/` | Locally bundled fallback catalog |
-| `README.md` | Project documentation |
+### File Descriptions
+
+| File / Directory        | Description                                                                                |
+| ----------------------- | ------------------------------------------------------------------------------------------ |
+| `assets/`               | Stores visual assets used by the application                                               |
+| `pcb-circuit-board.jpg` | AI-themed background image for the main interface                                          |
+| `data/`                 | Contains locally stored JSON data                                                          |
+| `fallback-tools.json`   | Provides fallback AI tools and API listings                                                |
+| `README.md`             | Project documentation                                                                      |
+| `index.html`            | Main AI Universe application interface                                                     |
+| `ph.html`               | Additional AI discovery interface using the Programming Hero API                           |
+| `script-ph.js`          | JavaScript functionality for the additional API implementation                             |
+| `script.js`             | Main application logic, API integration, search, filtering, sorting, and dynamic rendering |
+
+---
 
 ## Getting Started
 
-### Clone the Repository
+Follow the instructions below to run the project on your local machine.
+
+### Prerequisites
+
+- A modern web browser
+- Git
+- Python 3 (for running a local development server)
+- A code editor such as Visual Studio Code
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/aminbiography/ai-universe.git
 ```
 
-### Navigate to the Project
+### 2. Navigate to the Project Directory
 
 ```bash
 cd ai-universe
 ```
 
-### Start a Local Server
+### 3. Start a Local Development Server
 
-The application loads a local JSON fallback file. Run it through a local HTTP server instead of opening the HTML file directly.
+Because the application loads a local JSON fallback file, it should be served over HTTP rather than opened directly through the browser using the `file://` protocol.
 
 Using Python:
 
@@ -146,76 +251,125 @@ Using Python:
 python -m http.server 8000
 ```
 
-### Open the Application
+### 4. Open the Application
 
-Visit:
+Visit the following address in your browser:
 
 ```text
 http://localhost:8000
 ```
 
-The application will attempt to retrieve its remote catalogs and use the bundled fallback data when necessary.
+The application will attempt to retrieve data from its configured public catalogs and use the bundled fallback data when both remote sources are unavailable.
 
-## Live Deployment
+---
 
-The application is hosted through GitHub Pages.
+## Learning Objectives
 
-**Live Website:** https://aminbiography.github.io/ai-universe/
+This project provides practical experience with:
 
-**Source Repository:** https://github.com/aminbiography/ai-universe
+- JavaScript programming and ES6 concepts.
+- HTML5 document structure and CSS3 styling.
+- Bootstrap-based responsive web development.
+- Fetch API and external data integration.
+- Working with JSON data structures.
+- Asynchronous JavaScript programming.
+- Promise handling with `Promise.allSettled()`.
+- Dynamic DOM manipulation and content rendering.
+- Search functionality and real-time filtering.
+- Sorting and organizing dynamically retrieved data.
+- Creating interactive cards and modal interfaces.
+- Handling API errors and unavailable external resources.
+- Implementing local JSON fallback mechanisms.
+- Managing multiple data sources within a single application.
+- Deploying static web applications using GitHub Pages.
 
-## API Availability and Data Reliability
+---
 
-AI Universe is an AI discovery directory rather than an AI model inference service.
+## Important Notes & Limitations
 
-The application lists AI products and API providers. It does not execute AI model requests or store third-party API credentials.
+### External API Availability
 
-A few important considerations:
+The application depends on publicly accessible external catalogs. Their availability, response structures, endpoints, and access policies may change.
 
-- Public API availability and endpoint behavior may change.
-- Free-tier access does not imply unlimited or permanently free usage.
-- Some providers require registration or API credentials when users access their services.
-- Browser access may depend on the external provider's CORS configuration.
-- Catalog descriptions, pricing, and availability should be verified on the respective provider websites.
-- Local fallback data provides an alternative when remote catalogs are unavailable.
+### Free-Tier Information
 
-Catalog information remains subject to the respective providers' attribution and licensing requirements.
+The Free / Free Tier filter represents the pricing information or classification supplied by the catalog. It does not guarantee unlimited free usage or permanent free access.
 
-## Project Scope
+### API Authentication
 
-AI Universe brings together several areas of AI discovery:
+Some listed AI API providers require user registration, authentication, or API keys to access their services. The application provides discovery information and external links; it does not execute AI inference requests or store provider API keys.
 
-- AI tools and digital products.
-- Machine-learning platforms and services.
-- Developer APIs and integrations.
-- Product capabilities and feature exploration.
-- Pricing and free-tier discovery.
-- External provider and service navigation.
-- Multi-source catalog aggregation.
+### Fallback Catalog
 
-The goal is to provide a unified interface for exploring the expanding landscape of artificial intelligence services.
+The local fallback JSON file provides a limited collection of AI tools and API providers. It is intended to maintain basic discovery functionality when external catalogs are unavailable.
+
+---
+
+## Project Resources & References
+
+| Resource                   | Link                                                              |                                                                                                                   |
+| -------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| GitHub Repository          | [AI Universe](https://github.com/aminbiography/ai-universe)       |                                                                                                                   |
+| Live Application           | [AI Universe                                                      | Discover AI Tools]\([https://aminbiography.github.io/ai-universe/](https://aminbiography.github.io/ai-universe/)) |
+| Flocci AI Tools            | [AI Tools Directory](https://aitools.flocci.in/)                  |                                                                                                                   |
+| Public APIs                | [Public API Directory](https://publicapis.lol/)                   |                                                                                                                   |
+| Programming Hero API       | [AI Tools API](https://openapi.programming-hero.com/api/ai/tools) |                                                                                                                   |
+| Bootstrap                  | [Bootstrap Documentation](https://getbootstrap.com/)              |                                                                                                                   |
+| Bootstrap Icons            | [Bootstrap Icons](https://icons.getbootstrap.com/)                |                                                                                                                   |
+| Main HTML File             | `index.html`                                                      |                                                                                                                   |
+| Main JavaScript File       | `script.js`                                                       |                                                                                                                   |
+| Additional HTML File       | `ph.html`                                                         |                                                                                                                   |
+| Additional JavaScript File | `script-ph.js`                                                    |                                                                                                                   |
+| Fallback Data              | `data/fallback-tools.json`                                        |                                                                                                                   |
+| Visual Asset               | `assets/pcb-circuit-board.jpg`                                    |                                                                                                                   |
+
+---
+
+## Development & Future Opportunities
+
+The project establishes a foundation for exploring additional AI discovery and API integration concepts, including:
+
+- Expanded AI tools and platform catalogs.
+- Additional AI model and API provider integrations.
+- Advanced search and category-based filtering.
+- More comprehensive AI tool comparison functionality.
+- Enhanced pricing and subscription information.
+- Provider-specific authentication and API documentation.
+- Improved catalog synchronization and data validation.
+- Additional AI resource classification and organization.
+- Enhanced tool details and capability descriptions.
+- More advanced discovery and recommendation features.
+- Improved error handling and external API reliability.
+- Further development of interactive AI discovery experiences.
+
+---
+
+## About the Project
+
+**AI Universe** represents a practical application of JavaScript in modern web development, demonstrating how multiple public data sources can be integrated into a unified discovery platform.
+
+By combining external AI catalogs, machine-learning API listings, dynamic search, interactive filtering, detailed information modals, and locally bundled fallback data, the project demonstrates how programming concepts can be translated into a functional AI resource discovery experience.
+
+It is part of the **aminbiography** development portfolio, documenting projects, practical implementations, and continued exploration of web technologies and artificial intelligence.
+
+---
+
+## Contributing
+
+Contributions, issues, and feature requests are welcome! Feel free to check the [Issues page](https://github.com/aminbiography/ai-universe/issues).
+
+---
 
 ## Author
 
 **Mohammad Aminul Islam**
 
-GitHub: https://github.com/aminbiography
-
-Repository: https://github.com/aminbiography/ai-universe
-
-## Data Attribution
-
-- Flocci AI Tools: https://aitools.flocci.in/
-- Public APIs: https://publicapis.lol/
-
-Please consult the original sources for their current licensing, attribution, and redistribution requirements.
+- **GitHub:** [@aminbiography](https://github.com/aminbiography)
 
 ---
 
-**AI Universe — Explore AI. Discover Possibilities. Navigate Innovation.**
+\<p align="center">   \<strong>Explore · Discover · Learn · Build\</strong> \</p>
 
 ---
 
-#AIUniverse #AIUniverseHub #ArtificialIntelligence #AITools #AIAPIs #AIDirectory #AIResearch #AIExploration #MachineLearning #DeepLearning #GenerativeAI #AIPlatforms #AIProducts #FreeAITools #FreeAPIs #PublicAPIs #APIIntegration #MultiSourceData #DataAggregation #JavaScript #VanillaJavaScript #HTML5 #CSS3 #Bootstrap #FetchAPI #JSON #FrontendDevelopment #WebDevelopment #ResponsiveWebDesign #DynamicWebApplications #GitHubPages #OpenSourceProjects #MohammadAminulIslam
-
----
+\#AIUniverse #ArtificialIntelligence #AITools #AIAPIs #MachineLearning #JavaScript #ES6 #HTML5 #CSS3 #Bootstrap5 #FetchAPI #WebDevelopment #APIIntegration #aminbiography #MohammadAminulIslam
