@@ -19,7 +19,7 @@
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/aminbiography/ai-universe/refs/heads/main/assets/Ai-Universe.png" alt="AI Universe Project Preview">
+  <img src="https://raw.githubusercontent.com/aminbiography/ai-universe/refs/heads/main/assets/AI-Universe.png" alt="AI Universe Project Preview">
 </p>
 
 ---
