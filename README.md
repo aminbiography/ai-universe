@@ -1,13 +1,11 @@
 <p align="center">
-  
-<img src="[https://img.shields.io/badge/aminbiography%20%7C%20AI%20Universe-Artificial%20Intelligence-skyblue?style=for-the-badge&labelColor=green](https://img.shields.io/badge/aminbiography%20%7C%20AI%20Universe-Artificial%20Intelligence-skyblue?style=for-the-badge\&labelColor=green)" alt="aminbiography | AI Universe">
-  
-<img src="[https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge&labelColor=green](https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge\&labelColor=green)" alt="Study-Based Development">
+<img src="https://img.shields.io/badge/aminbiography%20%7C%20AI%20Universe-Artificial%20Intelligence-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | AI Universe">
 
+<img src="https://img.shields.io/badge/Development-Study--Based%20%26%20AI--Assisted%20Development-purple?style=for-the-badge&labelColor=green" alt="Study-Based & AI-Assisted Development">
 </p>
 
 <p align="center">
-&#x20; An interactive AI discovery platform bringing together artificial intelligence tools, machine-learning services, and developer APIs from multiple public catalogs, with dynamic search, filtering, and locally bundled fallback data.
+An interactive AI discovery platform bringing together artificial intelligence tools, machine-learning services, and developer APIs from multiple public catalogs, with dynamic search, filtering, and locally bundled fallback data.
 </p>
 
 ---
@@ -22,9 +20,9 @@
 
 
 
-\<p align="center">
-&#x20; \<em>Visual background reference for the AI Universe project.\</em>
-\</p>
+<p align="center">
+<em>Visual background reference for the AI Universe project.\</em>
+</p>
 
 ---
 
@@ -371,8 +369,8 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 ---
 
-\<p align="center">   \<strong>Explore · Discover · Learn · Build\</strong> \</p>
+<p align="center">   \<strong>Explore · Discover · Learn · Build\</strong> \</p>
 
 ---
 
-\#AIUniverse #ArtificialIntelligence #AITools #AIAPIs #MachineLearning #JavaScript #ES6 #HTML5 #CSS3 #Bootstrap5 #FetchAPI #WebDevelopment #APIIntegration #aminbiography #MohammadAminulIslam
+#AIUniverse #ArtificialIntelligence #AITools #AIAPIs #MachineLearning #JavaScript #ES6 #HTML5 #CSS3 #Bootstrap5 #FetchAPI #WebDevelopment #APIIntegration #aminbiography #MohammadAminulIslam
