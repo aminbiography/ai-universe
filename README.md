@@ -361,7 +361,7 @@ It is part of the **aminbiography** development portfolio, documenting projects,
 
 ---
 
-<p align="center"> <strong>Explore · Discover · Learn · Build\</strong> </p>
+<p align="center"> <strong>Explore · Discover · Learn · Build</strong> </p>
 
 ---
 
