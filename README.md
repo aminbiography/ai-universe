@@ -203,17 +203,17 @@ ai-universe/
 
 ### File Descriptions
 
-| File / Directory        | Description                                                                                |
-| ----------------------- | ------------------------------------------------------------------------------------------ |
-| `assets/`               | Stores visual assets used by the application                                               |
-| `pcb-circuit-board.jpg` | AI-themed background image for the main interface                                          |
-| `data/`                 | Contains locally stored JSON data                                                          |
-| `fallback-tools.json`   | Provides fallback AI tools and API listings                                                |
-| `README.md`             | Project documentation                                                                      |
-| `index.html`            | Main AI Universe application interface                                                     |
-| `ph.html`               | Additional AI discovery interface using the Programming Hero API                           |
-| `script-ph.js`          | JavaScript functionality for the additional API implementation                             |
-| `script.js`             | Main application logic, API integration, search, filtering, sorting, and dynamic rendering |
+| File / Directory        | Description                                                                                 |
+| ----------------------- | ------------------------------------------------------------------------------------------- |
+| `assets/`               | Stores visual assets used by the application.                                               |
+| `AI-Universe.png`       | AI Universe application preview image for project documentation.                            |
+| `pcb-circuit-board.jpg` | AI-themed background image for the main interface.                                          |
+| `data/`                 | Contains locally stored application data and JSON resources.                                |
+| `README.md`             | Project documentation and setup instructions.                                               |
+| `index.html`            | Main AI Universe application interface.                                                     |
+| `ph.html`               | Additional AI discovery interface using the Programming Hero API.                           |
+| `script-ph.js`          | JavaScript functionality for the additional Programming Hero API implementation.            |
+| `script.js`             | Main application logic, API integration, search, filtering, sorting, and dynamic rendering. |
 
 ---
 
@@ -306,21 +306,21 @@ The local fallback JSON file provides a limited collection of AI tools and API p
 
 ## Project Resources & References
 
-| Resource                   | Link                                                              |                                                                                                                   |
-| -------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| GitHub Repository          | [AI Universe](https://github.com/aminbiography/ai-universe)       |                                                                                                                   |
-| Live Application           | [AI Universe                                                      | Discover AI Tools]\([https://aminbiography.github.io/ai-universe/](https://aminbiography.github.io/ai-universe/)) |
-| Flocci AI Tools            | [AI Tools Directory](https://aitools.flocci.in/)                  |                                                                                                                   |
-| Public APIs                | [Public API Directory](https://publicapis.lol/)                   |                                                                                                                   |
-| Programming Hero API       | [AI Tools API](https://openapi.programming-hero.com/api/ai/tools) |                                                                                                                   |
-| Bootstrap                  | [Bootstrap Documentation](https://getbootstrap.com/)              |                                                                                                                   |
-| Bootstrap Icons            | [Bootstrap Icons](https://icons.getbootstrap.com/)                |                                                                                                                   |
-| Main HTML File             | `index.html`                                                      |                                                                                                                   |
-| Main JavaScript File       | `script.js`                                                       |                                                                                                                   |
-| Additional HTML File       | `ph.html`                                                         |                                                                                                                   |
-| Additional JavaScript File | `script-ph.js`                                                    |                                                                                                                   |
-| Fallback Data              | `data/fallback-tools.json`                                        |                                                                                                                   |
-| Visual Asset               | `assets/pcb-circuit-board.jpg`                                    |                                                                                                                   |
+| Resource                   | Link |
+| -------------------------- | ---- |
+| GitHub Repository          | [AI Universe](https://github.com/aminbiography/ai-universe) |
+| Live Application           | [AI Universe \| Discover AI Tools](https://aminbiography.github.io/ai-universe/) |
+| Flocci AI Tools            | [AI Tools Directory](https://aitools.flocci.in/) |
+| Public APIs                | [Public API Directory](https://publicapis.lol/) |
+| Programming Hero API       | [AI Tools API](https://openapi.programming-hero.com/api/ai/tools) |
+| Bootstrap                  | [Bootstrap Documentation](https://getbootstrap.com/) |
+| Bootstrap Icons            | [Bootstrap Icons](https://icons.getbootstrap.com/) |
+| Main HTML File             | `index.html` |
+| Main JavaScript File       | `script.js` |
+| Additional HTML File       | `ph.html` |
+| Additional JavaScript File | `script-ph.js` |
+| AI Universe Preview        | `assets/AI-Universe.png` |
+| Background Image           | `assets/pcb-circuit-board.jpg` |                                                                                                                |
 
 ---
 
@@ -350,12 +350,6 @@ The project establishes a foundation for exploring additional AI discovery and A
 By combining external AI catalogs, machine-learning API listings, dynamic search, interactive filtering, detailed information modals, and locally bundled fallback data, the project demonstrates how programming concepts can be translated into a functional AI resource discovery experience.
 
 It is part of the **aminbiography** development portfolio, documenting projects, practical implementations, and continued exploration of web technologies and artificial intelligence.
-
----
-
-## Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the [Issues page](https://github.com/aminbiography/ai-universe/issues).
 
 ---
 
