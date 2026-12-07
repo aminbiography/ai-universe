@@ -189,10 +189,10 @@ If one external catalog becomes unavailable, the application can continue using 
 ai-universe/
 │
 ├── assets/
+│   ├── AI-Universe.png
 │   └── pcb-circuit-board.jpg
 │
 ├── data/
-│   └── fallback-tools.json
 │
 ├── README.md
 ├── index.html
