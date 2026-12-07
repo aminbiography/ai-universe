@@ -18,10 +18,8 @@ An interactive AI discovery platform bringing together artificial intelligence t
 
 ---
 
-
-
 <p align="center">
-<em>https://raw.githubusercontent.com/aminbiography/ai-universe/refs/heads/main/assets/AI-Universe.png</em>
+  <img src="https://raw.githubusercontent.com/aminbiography/ai-universe/refs/heads/main/assets/AI-Universe.png" alt="AI Universe Project Preview">
 </p>
 
 ---
