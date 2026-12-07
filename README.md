@@ -21,7 +21,7 @@ An interactive AI discovery platform bringing together artificial intelligence t
 
 
 <p align="center">
-<em>Visual background reference for the AI Universe project.\</em>
+<em>https://raw.githubusercontent.com/aminbiography/ai-universe/refs/heads/main/assets/AI-Universe.png</em>
 </p>
 
 ---
