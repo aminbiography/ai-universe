@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-An interactive AI discovery platform bringing together artificial intelligence tools, machine-learning services, and developer APIs from multiple public catalogs, with dynamic search, filtering, and locally bundled fallback data.
+  An interactive AI discovery platform for exploring artificial intelligence tools, machine-learning services, and developer APIs through multiple public catalogs, featuring dynamic search, filtering, sorting, and detailed tool information.
 </p>
 
 ---
